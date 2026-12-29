@@ -180,6 +180,7 @@ export default function App() {
         <Logo className="footer-logo" />
         <p>{TAGLINE} ♡</p>
         <p className="footer-small">© {new Date().getFullYear()} {BRAND}</p>
+        <p className="footer-small">Website by <a href="https://github.com/Lyrixcs-Miles" target="_blank" rel="noopener">Lyrixcs Miles</a> &amp; <a href="https://azhyre.co.za" target="_blank" rel="noopener">AZHYRE</a>. <a href="https://portfolio.azhyre.co.za" target="_blank" rel="noopener">Want a website like this?</a></p>
       </footer>
 
       <div className={`toast${toast ? ' toast-show' : ''}`} role="status" aria-live="polite">

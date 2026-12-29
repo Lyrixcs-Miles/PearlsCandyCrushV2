@@ -32,3 +32,8 @@ The bag is saved in the visitor's browser. **Send order on WhatsApp** opens What
 ## Deployment
 
 `.github/workflows/deploy.yml` builds the site and publishes it to GitHub Pages on every push to `main`.
+
+## Website credit
+
+The footer names who made the website: "Lyrixcs Miles" (GitHub), "AZHYRE" (azhyre.co.za) and "Want a website like this?"
+(portfolio.azhyre.co.za). It is in the footer in `src/App.tsx`. Added 29 December 2026.

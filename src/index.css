@@ -216,6 +216,7 @@ a { color: inherit; }
 .footer-logo { width: 220px; height: auto; margin: 0 auto 6px; }
 .site-footer p { margin: 0; font-family: var(--font-script); font-size: 24px; color: var(--pink); }
 .site-footer .footer-small { margin-top: 10px; font: 600 15px var(--font-body); color: var(--maroon); opacity: .7; }
+.site-footer .footer-small a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Toast */
 .toast { position: fixed; left: 50%; bottom: 20px; z-index: 60; display: flex; align-items: center; gap: 14px; max-width: calc(100% - 32px); padding: 12px 12px 12px 20px; border-radius: 999px; background: var(--maroon); color: #fff; font-weight: 700; box-shadow: 0 12px 30px #0004; transform: translate(-50%, 140%); visibility: hidden; transition: transform .3s, visibility 0s .3s; box-sizing: border-box; }
